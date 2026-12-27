@@ -123,3 +123,7 @@ Small improvements, ideas, or security suggestions are always welcome.
 
 Developed by **CrackNicolas**  
 Focused on security and developer tooling.
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
